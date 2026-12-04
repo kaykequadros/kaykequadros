@@ -1,4 +1,8 @@
-<img src="assets/header.png" alt="Kayke Quadros, Product Engineer and Forward Deployed Engineer. I take products from zero to production, close to the people who use them." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+  <img src="assets/header-light.png" alt="Kayke Quadros, Product Engineer and Forward Deployed Engineer. I take products from zero to production, close to the people who use them." width="100%">
+</picture>
 
 ### Hi, I'm Kayke 👋
 
