@@ -15,15 +15,15 @@ I work **AI-native**: I write the specs and architecture decisions, direct codin
 <table>
   <tr>
     <td width="30%">🩺 <b>Clinical SaaS for therapy clinics</b></td>
-    <td>Multi-tenant on PostgreSQL row-level security · append-only clinical and financial records · Ed25519-signed clinical notes · health data hosted in Brazil under LGPD · WhatsApp Cloud API reminders · speech-to-text dictation · 11,000+ tests in CI against real PostgreSQL · p95 API latency of 92 ms</td>
+    <td>Multi-tenant on PostgreSQL row-level security · append-only clinical and financial records · Ed25519-signed clinical notes · database, files and API hosted in São Paulo under LGPD · WhatsApp Cloud API reminders · speech-to-text dictation · privacy-first PostHog with a schema-validated event catalog · 12,700+ automated tests (API against real PostgreSQL) in a pre-deploy gate · p95 API latency of 92 ms at beta scale</td>
   </tr>
   <tr>
     <td width="30%">📱 <b>Consumer subscription app (web + Android)</b></td>
-    <td>Subscriptions with Stripe, Pix Automático and RevenueCat · PostHog funnels for signup, activation and checkout · JWT + CSRF, Google OAuth, email OTP, rate limiting · 1,250+ tests and a CI gate before every deploy</td>
+    <td>Subscriptions with Stripe, Pix Automático and RevenueCat · PostHog funnels for signup, activation and checkout · JWT + CSRF, Google OAuth, email OTP, rate limiting · 1,250+ tests</td>
   </tr>
   <tr>
     <td width="30%">📊 <b>B2B reporting product</b></td>
-    <td>Paid checkout for professionals generating branded reports, with Pix Automático billing</td>
+    <td>Started with one customer who wanted to use the reports with her own clients, under her own brand · white-label PDF pipeline on headless Chromium, built in a day · self-serve checkout within a week · her follow-up requests shipped within two weeks</td>
   </tr>
 </table>
 
@@ -31,7 +31,7 @@ I work **AI-native**: I write the specs and architecture decisions, direct codin
 
 ### How I work
 
-- **Talk to users.** I onboard customers in 1:1 sessions and turn what I hear into small releases. One clinic owner's list of requests became four production releases in two days.
+- **Talk to users.** I onboard customers in 1:1 sessions and turn what I hear into small releases. One clinic hit a gap while onboarding in the morning; five scoped features were live that afternoon.
 - **Write it down.** 500+ architecture decision records, so decisions survive the next change.
 - **Measure.** A typed PostHog event catalog with no personal data, and funnels that tell me whether a release worked.
 
