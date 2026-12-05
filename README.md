@@ -12,8 +12,7 @@ Product Engineer. I take products from idea to production as the only engineer, 
 
 - ⏱️ **Same-day turnaround.** A new clinic got stuck onboarding at 11 a.m. By 4 p.m., five scoped features were live.
 - 🎙️ **Voice note to production overnight.** A therapist reported a bug in a WhatsApp voice note at 8 a.m. The fix, plus a new feature for two-child sessions, was live the next morning.
-- 📈 **Daily use.** One clinic ran 106 sessions and 43 signed clinical notes through the product in 30 days. 7 clinics were active in a 21-day window, all on trial.
-- 🤝 **One customer's request became a B2B product.** She wanted to use the reports with her own clients, under her own brand. The first white-label version shipped in a day, self-serve checkout within a week, and her follow-up requests within two weeks.
+- 🤝 **A customer conversation became a B2B product.** A professional wanted to use the reports with her own clients, under her own brand. The first white-label version shipped in a day and self-serve checkout within a week.
 - 🛡️ **Privacy-first analytics.** PostHog with a schema-validated event catalog, a lint rule that blocks raw tracking calls, and no personal data. A pre-deploy check caught a scrubber bug that would have merged every user into one ID.
 - 🔧 **Payments incident fixed in three layers.** Webhooks from other apps could pause the payment queue, and broken idempotency was dropping real retries. Fixed with mutation-checked tests.
 
@@ -21,7 +20,7 @@ Product Engineer. I take products from idea to production as the only engineer, 
 
 | | |
 |---|---|
-| 🩺 **Clinical SaaS for therapy clinics** | PostgreSQL row-level security · append-only records · Ed25519-signed notes · database, files and API in São Paulo (LGPD) · 12,700+ automated tests in a pre-deploy gate · p95 92 ms at beta scale |
+| 🩺 **Clinical SaaS for therapy clinics** | PostgreSQL row-level security · append-only records · Ed25519-signed notes · database, files and API in São Paulo (LGPD) · 12,700+ automated tests in a pre-deploy gate |
 | 📱 **Consumer subscription app (web + Android)** | Stripe, Pix Automático and RevenueCat · PostHog funnels · 1,250+ tests |
 | 📊 **B2B reporting product** | White-label PDF pipeline on headless Chromium · an audit that generated 7,776 PDFs closed a quota race condition |
 
