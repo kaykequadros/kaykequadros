@@ -24,7 +24,7 @@ Product Engineer. I take products from idea to production as the only engineer, 
 | 📱 **Consumer subscription app (web + Android)** | Stripe, Pix Automático and RevenueCat · PostHog funnels · 1,250+ tests |
 | 📊 **B2B reporting product** | White-label PDF pipeline on headless Chromium · an audit that generated 7,776 PDFs closed a quota race condition |
 
-> These products live in private repositories. Public examples are on the way.
+> These products live in private repositories. In public: [**posthog-safe-events**](https://github.com/kaykequadros/posthog-safe-events), typed PostHog events with personal data kept out ([npm](https://www.npmjs.com/package/posthog-safe-events)).
 
 ### Stack
 
