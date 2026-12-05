@@ -6,34 +6,26 @@
 
 ### Hi, I'm Kayke 👋
 
-I build software products end to end and stay close to the people who use them. In the past year I took **three products from idea to production as the only person on the team**: user interviews, data model, billing, analytics and operations.
+Product Engineer. I take products from idea to production as the only engineer, and I stay close to the people who use them. I work **AI-native**: I write the specs and architecture decisions, direct coding agents (Claude Code, Codex), review every change, and own testing, security and production.
 
-I work **AI-native**: I write the specs and architecture decisions, direct coding agents (Claude Code, Codex), review every change, and own testing, security and production.
+### Results
+
+- ⏱️ **Same-day turnaround.** A new clinic got stuck onboarding at 11 a.m. By 4 p.m., five scoped features were live.
+- 🎙️ **Voice note to production overnight.** A therapist reported a bug in a WhatsApp voice note at 8 a.m. The fix, plus a new feature for two-child sessions, was live the next morning.
+- 📈 **Daily use.** One clinic ran 106 sessions and 43 signed clinical notes through the product in 30 days. 7 clinics were active in a 21-day window, all on trial.
+- 🤝 **One customer's request became a B2B product.** She wanted to use the reports with her own clients, under her own brand. The first white-label version shipped in a day, self-serve checkout within a week, and her follow-up requests within two weeks.
+- 🛡️ **Privacy-first analytics.** PostHog with a schema-validated event catalog, a lint rule that blocks raw tracking calls, and no personal data. A pre-deploy check caught a scrubber bug that would have merged every user into one ID.
+- 🔧 **Payments incident fixed in three layers.** Webhooks from other apps could pause the payment queue, and broken idempotency was dropping real retries. Fixed with mutation-checked tests.
 
 ### What I've shipped
 
-<table>
-  <tr>
-    <td width="30%">🩺 <b>Clinical SaaS for therapy clinics</b></td>
-    <td>Multi-tenant on PostgreSQL row-level security · append-only clinical and financial records · Ed25519-signed clinical notes · database, files and API hosted in São Paulo under LGPD · WhatsApp Cloud API reminders · speech-to-text dictation · privacy-first PostHog with a schema-validated event catalog · 12,700+ automated tests (API against real PostgreSQL) in a pre-deploy gate · p95 API latency of 92 ms at beta scale</td>
-  </tr>
-  <tr>
-    <td width="30%">📱 <b>Consumer subscription app (web + Android)</b></td>
-    <td>Subscriptions with Stripe, Pix Automático and RevenueCat · PostHog funnels for signup, activation and checkout · JWT + CSRF, Google OAuth, email OTP, rate limiting · 1,250+ tests</td>
-  </tr>
-  <tr>
-    <td width="30%">📊 <b>B2B reporting product</b></td>
-    <td>Started with one customer who wanted to use the reports with her own clients, under her own brand · white-label PDF pipeline on headless Chromium, built in a day · self-serve checkout within a week · her follow-up requests shipped within two weeks</td>
-  </tr>
-</table>
+| | |
+|---|---|
+| 🩺 **Clinical SaaS for therapy clinics** | PostgreSQL row-level security · append-only records · Ed25519-signed notes · database, files and API in São Paulo (LGPD) · 12,700+ automated tests in a pre-deploy gate · p95 92 ms at beta scale |
+| 📱 **Consumer subscription app (web + Android)** | Stripe, Pix Automático and RevenueCat · PostHog funnels · 1,250+ tests |
+| 📊 **B2B reporting product** | White-label PDF pipeline on headless Chromium · an audit that generated 7,776 PDFs closed a quota race condition |
 
 > These products live in private repositories. Public examples are on the way.
-
-### How I work
-
-- **Talk to users.** I onboard customers in 1:1 sessions and turn what I hear into small releases. One clinic hit a gap while onboarding in the morning; five scoped features were live that afternoon.
-- **Write it down.** 500+ architecture decision records, so decisions survive the next change.
-- **Measure.** A typed PostHog event catalog with no personal data, and funnels that tell me whether a release worked.
 
 ### Stack
 
@@ -45,19 +37,19 @@ I work **AI-native**: I write the specs and architecture decisions, direct codin
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-21262D?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-EAEEF2?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Fastify-21262D?style=for-the-badge&logo=fastify&logoColor=white"><img alt="Fastify" src="https://img.shields.io/badge/Fastify-EAEEF2?style=for-the-badge&logo=fastify&logoColor=000000&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostgreSQL-21262D?style=for-the-badge&logo=postgresql&logoColor=4169E1"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-EAEEF2?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=EAEEF2"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MongoDB-21262D?style=for-the-badge&logo=mongodb&logoColor=47A248"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-EAEEF2?style=for-the-badge&logo=mongodb&logoColor=47A248&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Drizzle-21262D?style=for-the-badge&logo=drizzle&logoColor=C5F74F"><img alt="Drizzle" src="https://img.shields.io/badge/Drizzle-EAEEF2?style=for-the-badge&logo=drizzle&logoColor=4D7C0F&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Zod-21262D?style=for-the-badge&logo=zod&logoColor=3E67B1"><img alt="Zod" src="https://img.shields.io/badge/Zod-EAEEF2?style=for-the-badge&logo=zod&logoColor=3E67B1&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-21262D?style=for-the-badge&logo=cloudflare&logoColor=F38020"><img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-EAEEF2?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=EAEEF2"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub_Actions-21262D?style=for-the-badge&logo=githubactions&logoColor=2088FF"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-EAEEF2?style=for-the-badge&logo=githubactions&logoColor=2088FF&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostHog-21262D?style=for-the-badge&logo=posthog&logoColor=F9BD2B"><img alt="PostHog" src="https://img.shields.io/badge/PostHog-EAEEF2?style=for-the-badge&logo=posthog&logoColor=1D4AFF&labelColor=EAEEF2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Stripe-21262D?style=for-the-badge&logo=stripe&logoColor=635BFF"><img alt="Stripe" src="https://img.shields.io/badge/Stripe-EAEEF2?style=for-the-badge&logo=stripe&logoColor=635BFF&labelColor=EAEEF2"></picture>
 
 ### Before software
 
-Nine years at a UFMG public science museum leading digital production: real-time interactive installations and fulldome films for 90,000+ visitors a year, delivered on fixed public launch dates. That's where I learned to translate experts' needs for a general audience, and to ship systems that can't fail in front of people.
+Nine years leading digital production at a UFMG public science museum: interactive installations and fulldome films for 90,000+ visitors a year, shipped on fixed public launch dates.
 
 ### Let's talk
 
-Open to **Product Engineer** and **Forward Deployed Engineer** roles: remote (US/EU overlap), on-site or hybrid in Brazil, or relocation.
+Open to **Product Engineer** and **Forward Deployed Engineer** roles. Remote from Brazil with flexible hours (US and EU overlap from 5 a.m. BRT), as a contractor through my own registered company or full-time. Open to relocation with sponsorship.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kaykequadros-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaykequadros/)
