@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
-  <img src="assets/header-light.png" alt="Kayke Quadros, Product Engineer and Forward Deployed Engineer. I take products from zero to production, close to the people who use them." width="100%">
+  <img src="assets/header-light.png" alt="Kayke Quadros, Product Engineer. I take products from zero to production, close to the people who use them." width="100%">
 </picture>
 
 ### Hi, I'm Kayke 👋
@@ -49,6 +49,6 @@ Nine years leading digital production at a UFMG public science museum: interacti
 
 ### Let's talk
 
-Open to **Product Engineer** and **Forward Deployed Engineer** roles. Remote from Brazil with flexible hours (US and EU overlap from 5 a.m. BRT), as a contractor through my own registered company or full-time. Open to relocation with sponsorship.
+Open to **Product Engineer** roles. Remote from Brazil with flexible hours (US and EU overlap from 5 a.m. BRT), as a contractor through my own registered company or full-time. Open to relocation with sponsorship.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kaykequadros-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaykequadros/)
