@@ -2,7 +2,7 @@
 
 **I'm a senior animator, motion designer and editor who also builds products.** I animate for film and TV, run my own animation studio, [Quanima](https://www.quanima.com), and design and build software.
 
-I'm currently working on [Aterapy](https://aterapy.com), a platform for therapists and clinics. I'm the only designer and engineer on it, and 10 clinics and therapists in Brazil use it.
+I'm currently working on [Aterapy](https://aterapy.com), a platform for therapists and clinics. I'm the only designer and engineer on it, and 15 clinics and therapists in Brazil use it. It's built around Brazil's data privacy law (LGPD): the database itself keeps each clinic's records separate, and access to them goes into a log that can't be edited.
 
 Other things I've built:
 
