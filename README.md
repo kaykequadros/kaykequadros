@@ -1,6 +1,6 @@
 # Hi! I'm Kayke 👋
 
-**I'm a senior motion designer, animator and editor who also builds products.** I animate for film and TV, run my own animation studio, [Quanima](https://www.quanima.com), and design and build software.
+**I'm a senior motion designer, animator and editor who also builds products.** I animate for film, TV, web and mobile, run my own animation studio, [Quanima](https://www.quanima.com), and design and build software.
 
 I'm currently working on [Aterapy](https://aterapy.com), a platform for therapists and clinics. I do all the design and engineering, and my business partner, Carlos Eduardo Celani, is an occupational therapist who brings the clinical knowledge. 10 clinics and therapists in Brazil use it. It's built around Brazil's data privacy law (LGPD): the database itself keeps each clinic's records separate, and access to them goes into a log that can't be edited.
 
