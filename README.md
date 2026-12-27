@@ -1,6 +1,6 @@
 # Hi! I'm Kayke 👋
 
-**I'm a senior animator, motion designer and editor who also builds products.** I animate for film and TV, run my own animation studio, [Quanima](https://www.quanima.com), and design and build software.
+**I'm a senior motion designer, animator and editor who also builds products.** I animate for film and TV, run my own animation studio, [Quanima](https://www.quanima.com), and design and build software.
 
 I'm currently working on [Aterapy](https://aterapy.com), a platform for therapists and clinics. I do all the design and engineering, and my business partner, Carlos Eduardo Celani, is an occupational therapist who brings the clinical knowledge. 10 clinics and therapists in Brazil use it. It's built around Brazil's data privacy law (LGPD): the database itself keeps each clinic's records separate, and access to them goes into a log that can't be edited.
 
@@ -12,4 +12,11 @@ Other things I've built:
 
 I work with coding agents: I write the specs, review every change, and take care of testing and production. Most of my code is in private repositories, and I'm happy to walk through it.
 
-My animation work is at [kaykequadros.com](https://kaykequadros.com). You can also find me on [LinkedIn](https://www.linkedin.com/in/kaykequadros/).
+<a href="https://ufmg.br"><img src="assets/ufmg.svg" alt="UFMG" width="190"></a>
+
+**BA in Animation and Digital Arts, Federal University of Minas Gerais (UFMG).** An interdisciplinary degree across screenwriting, live-action film, animation, video editing, interactive design and installations, game design and programming, including algorithms and data structures.
+
+- Among Latin America's top 10: [Times Higher Education 2026](https://www.timeshighereducation.com/news/latin-america-university-rankings-2026-results-announced)
+- No. 1 federal university in Brazil: [Folha](https://www.em.com.br/gerais/2026/10/7524340-ufmg-conquista-o-posto-de-melhor-universidade-federal-do-brasil-em-ranking.html) and [Shanghai](https://www.ufmg.br/comunicacao/noticias/institucional/ufmg-segue-como-a-melhor-federal-do-brasil-no-ranking-de-xangai/) Rankings 2026
+
+My motion and animation work is at [kaykequadros.com](https://kaykequadros.com). You can also find me on [LinkedIn](https://www.linkedin.com/in/kaykequadros/).
