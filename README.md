@@ -1,8 +1,8 @@
 # Hi! I'm Kayke 👋
 
-**I'm a Senior Motion Designer & AI-Native Product Engineer.** I make films, brands, websites and products, and run my own animation studio, [Quanima](https://www.quanima.com).
+**I'm a Senior Motion Designer & AI-Native Product Engineer.** 10+ years in motion design, animation, video editing and web. I make films, brands, websites and products, and run my own animation studio, [Quanima](https://www.quanima.com).
 
-I'm currently working on [Aterapy](https://aterapy.com), a platform for therapists and clinics. I do all the design and engineering, and my business partner, Carlos Eduardo Celani, is an occupational therapist who brings the clinical knowledge. 10 clinics and therapists in Brazil use it. It's built around Brazil's data privacy law (LGPD): the database itself keeps each clinic's records separate, and access to them goes into a log that can't be edited.
+I'm currently working on [Aterapy](https://aterapy.com), a platform for therapists and clinics. I'm a co-founder and do all the product, design, engineering, brand and motion. My co-founder, Carlos Eduardo Celani, is an occupational therapist and brings the clinical knowledge. 10 clinics and therapists in Brazil use it. It's built around Brazil's data privacy law (LGPD): the database itself keeps each clinic's records separate, and access to them goes into a log that can't be edited.
 
 Other things I've built:
 
